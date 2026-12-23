@@ -1,0 +1,15 @@
+- insert:
+    - id: paperdog
+      name: 'paperdog'
+      config:
+        storageDir: ./papers
+        interests: []
+        dailyDigest:
+          enabled: false
+          count: 5
+          time: '08:30'
+          timezone: Asia/Shanghai
+        fetch:
+          batchSize: 20
+          maxPerRun: 100
+          requestIntervalMs: 3000

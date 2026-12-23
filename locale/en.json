@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "paperDog paper tracking",
+    "description": "Track arXiv/OpenAlex papers by keywords, authors, fields and date ranges; store papers locally and receive a scheduled daily digest.",
+    "detail": "docs/DETAIL.md"
+  }
+}

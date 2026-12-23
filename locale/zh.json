@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "paperDog 论文追踪",
+    "description": "按关键词、作者、研究领域和时间范围追踪 arXiv/OpenAlex 论文，本地建库保存，并按设定每日推送新论文摘要提醒。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,16 @@
+# Dependencies（本地链接安装时生成的符号链接目录）
+node_modules/
+
+# 用户论文库（运行时数据，不入库）
+papers/
+
+# 临时验证产物
+.verify-tmp/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/

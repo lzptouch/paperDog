@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>ArXiv Query: search_query=all:electron</title>
+  <id>http://arxiv.org/api/c333aa0c-59ea-4f73-b61d-7bb0d4b47a1f</id>
+  <updated>2026-12-20T00:00:00-05:00</updated>
+  <opensearch:totalResults xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">2</opensearch:totalResults>
+  <entry>
+    <id>http://arxiv.org/abs/2512.12345v1</id>
+    <updated>2026-12-18T02:00:42Z</updated>
+    <published>2026-12-17T14:30:00Z</published>
+    <title>Electron Dynamics in Two-Dimensional Materials</title>
+    <summary>  We study electron transport in two-dimensional materials. The results show a
+  significant enhancement of mobility under strain. </summary>
+    <author><name>Alice Zhang</name></author>
+    <author><name>Bob Li</name></author>
+    <arxiv:doi xmlns:arxiv="http://arxiv.org/schemas/atom">10.1000/test.doi</arxiv:doi>
+    <link href="http://arxiv.org/abs/2512.12345v1" rel="alternate" type="text/html"/>
+    <link href="http://arxiv.org/pdf/2512.12345v1" rel="related" type="application/pdf"/>
+    <arxiv:primary_category xmlns:arxiv="http://arxiv.org/schemas/atom" term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.mtrl-sci" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.app-ph" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.99999v2</id>
+    <updated>2026-12-19T08:10:00Z</updated>
+    <published>2026-12-15T09:00:00Z</published>
+    <title>A Second Paper About Electrons</title>
+    <summary>Second paper abstract text.</summary>
+    <author><name>Carol Wang</name></author>
+    <link href="http://arxiv.org/abs/2512.99999v2" rel="alternate" type="text/html"/>
+    <link href="http://arxiv.org/pdf/2512.99999v2" rel="related" type="application/pdf"/>
+    <arxiv:primary_category xmlns:arxiv="http://arxiv.org/schemas/atom" term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="physics.acc-ph" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+</feed>

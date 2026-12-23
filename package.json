@@ -1,0 +1,66 @@
+{
+  "name": "paperdog",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Track arXiv/OpenAlex papers by interests, authors, fields and date ranges; store them locally and get a daily digest. A DeepSeek Harness plugin.",
+  "author": "lzptouch",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzptouch/paperDog.git"
+  },
+  "homepage": "https://github.com/lzptouch/paperDog#readme",
+  "bugs": {
+    "url": "https://github.com/lzptouch/paperDog/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "paper",
+    "arxiv",
+    "openalex",
+    "research",
+    "paper-tracking",
+    "digest"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-tools": ">=0.1.2-rc.1",
+    "@deepseek-ai/dsh-llm": ">=0.1.2-rc.1"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.2"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

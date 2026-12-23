@@ -1,0 +1,34 @@
+{
+  "meta": { "count": 2, "next_cursor": "ABC123CURSOR" },
+  "results": [
+    {
+      "id": "https://openalex.org/W2981797963",
+      "doi": "https://doi.org/10.7717/peerj.4375",
+      "title": "The state of OA: a large-scale analysis of the prevalence and impact of Open Access articles",
+      "publication_date": "2026-11-02",
+      "authorships": [
+        { "author": { "id": "https://openalex.org/A5023888391", "display_name": "Heather Piwowar" } },
+        { "author": { "id": "https://openalex.org/A5013888392", "display_name": "Jason Priem" } }
+      ],
+      "topics": [
+        { "id": "https://openalex.org/T10732", "display_name": "Open Access Publishing" }
+      ],
+      "primary_location": { "pdf_url": "https://peerj.com/articles/4375.pdf" },
+      "open_access": { "oa_url": "https://peerj.com/articles/4375" }
+    },
+    {
+      "id": "https://openalex.org/W3123456789",
+      "doi": null,
+      "title": "Graph Neural Networks for Citation Recommendation",
+      "publication_date": "2026-12-01",
+      "authorships": [
+        { "author": { "id": "https://openalex.org/A5999888777", "display_name": "Dora Maar" } }
+      ],
+      "topics": [
+        { "id": "https://openalex.org/T114162", "display_name": "Graph Neural Networks" }
+      ],
+      "primary_location": { "pdf_url": null },
+      "open_access": { "oa_url": null }
+    }
+  ]
+}
